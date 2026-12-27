@@ -5,6 +5,7 @@
 #   ・URLでも動画IDだけでも構いません
 #   ・書き換えたら update-archives.ps1 を実行すると index.html に反映されます
 
+https://www.youtube.com/watch?v=AJO7hWv4FWI
 https://www.youtube.com/watch?v=fD3Dgt5MUqY
 https://www.youtube.com/watch?v=atzOYV4uaj8
 https://www.youtube.com/watch?v=a-lqFQs8Qic
